@@ -1,0 +1,14 @@
+name: SimpleDisenchant
+version: 2.0
+main: com.example.disenchant.SimpleDisenchant
+api-version: '1.20'
+description: Plugin disenchant dengan GUI, biaya XP level, dan biaya item
+commands:
+  disenchant:
+    description: Membuka menu GUI untuk melepas enchant dari item di tangan
+    usage: /disenchant
+    permission: simpledisenchant.use
+permissions:
+  simpledisenchant.use:
+    description: Mengizinkan penggunaan perintah /disenchant
+    default: true

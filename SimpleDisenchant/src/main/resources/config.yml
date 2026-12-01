@@ -1,0 +1,14 @@
+cost:
+  xp-levels: 3
+  item-material: BOOK
+  item-amount: 1
+
+messages:
+  no-permission: "&cKamu tidak memiliki izin untuk menggunakan perintah ini."
+  not-player: "&cPerintah ini hanya bisa digunakan oleh pemain."
+  invalid-item: "&cPegang tools atau armor yang memiliki enchant di tangan utama!"
+  no-enchants: "&eItem ini tidak memiliki enchant apa pun."
+  not-enough-xp: "&cKamu membutuhkan minimal %xp% level XP untuk melakukan disenchant."
+  not-enough-item: "&cKamu membutuhkan %amount%x %item% di inventory untuk melakukan disenchant."
+  inventory-full: "&eInventory penuh, Enchanted Book dijatuhkan di dekatmu."
+  success: "&aBerhasil melepas &f%enchant% %level% &amenjadi Enchanted Book!"
